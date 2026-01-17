@@ -1,0 +1,1253 @@
+/* ==========================================================================
+   TEMPLATE SOCIÉTÉ DE GESTION - CSS OPTIMISÉ
+   Version: 6.0 (Fusionné & Nettoyé)
+   Compatibilité: GeneratePress + JetEngine
+   ========================================================================== */
+
+/* ==========================================================================
+   1. VARIABLES CSS
+   ========================================================================== */
+
+:root {
+    /* Couleurs principales */
+    --cmw-primary: #1a2b4a;
+    --cmw-primary-light: #2a3f5f;
+    --cmw-primary-dark: #0f1a2d;
+    --cmw-accent: #c9a227;
+    --cmw-accent-light: #d4b03c;
+    --cmw-accent-dark: #b8911c;
+
+    /* Couleurs neutres */
+    --cmw-white: #ffffff;
+    --cmw-gray-50: #f8f9fa;
+    --cmw-gray-100: #f1f3f5;
+    --cmw-gray-200: #e9ecef;
+    --cmw-gray-300: #dee2e6;
+    --cmw-gray-400: #ced4da;
+    --cmw-gray-500: #adb5bd;
+    --cmw-gray-600: #6c757d;
+    --cmw-gray-700: #495057;
+    --cmw-gray-800: #343a40;
+    --cmw-gray-900: #212529;
+
+    /* Couleurs sémantiques */
+    --cmw-success: #28a745;
+    --cmw-warning: #ffc107;
+    --cmw-danger: #dc3545;
+    --cmw-info: #17a2b8;
+
+    /* Typographie */
+    --cmw-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --cmw-font-heading: 'Playfair Display', Georgia, serif;
+
+    /* Espacements */
+    --cmw-spacing-xs: 0.25rem;
+    --cmw-spacing-sm: 0.5rem;
+    --cmw-spacing-md: 1rem;
+    --cmw-spacing-lg: 1.5rem;
+    --cmw-spacing-xl: 2rem;
+    --cmw-spacing-2xl: 3rem;
+    --cmw-spacing-3xl: 4rem;
+
+    /* Bordures et ombres */
+    --cmw-radius-sm: 4px;
+    --cmw-radius-md: 8px;
+    --cmw-radius-lg: 12px;
+    --cmw-radius-xl: 16px;
+    --cmw-shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --cmw-shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+    --cmw-shadow-lg: 0 8px 30px rgba(0,0,0,0.12);
+    --cmw-shadow-xl: 0 20px 40px rgba(0,0,0,0.15);
+
+    /* Transitions */
+    --cmw-transition-fast: 0.15s ease;
+    --cmw-transition-base: 0.3s ease;
+    --cmw-transition-slow: 0.5s ease;
+}
+
+/* ==========================================================================
+   2. RESET & FOND DE PAGE
+   ========================================================================== */
+
+.single-societe_gestion {
+    background-color: var(--cmw-gray-100) !important;
+}
+
+.single-societe_gestion .site-content {
+    background-color: transparent !important;
+}
+
+.single-societe_gestion #page {
+    background-color: var(--cmw-gray-100) !important;
+}
+
+/* ==========================================================================
+   3. HEADER DU SITE
+   ========================================================================== */
+
+.single-societe_gestion .site-header {
+    background: linear-gradient(135deg, var(--cmw-primary) 0%, var(--cmw-primary-dark) 100%) !important;
+    box-shadow: var(--cmw-shadow-md);
+}
+
+.single-societe_gestion .main-navigation a {
+    color: var(--cmw-white) !important;
+    transition: color var(--cmw-transition-fast);
+}
+
+.single-societe_gestion .main-navigation a:hover {
+    color: var(--cmw-accent) !important;
+}
+
+/* ==========================================================================
+   4. CONTAINER PRINCIPAL
+   ========================================================================== */
+
+.cmw-gerant-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--cmw-spacing-xl);
+    font-family: var(--cmw-font-primary);
+}
+
+.cmw-gerant-container * {
+    box-sizing: border-box;
+}
+
+.cmw-gerant-container .cmw-section {
+    padding: 0;
+    margin: 0;
+    background: transparent;
+}
+
+/* ==========================================================================
+   5. HERO HEADER
+   ========================================================================== */
+
+.cmw-hero-header {
+    background: linear-gradient(135deg, var(--cmw-primary) 0%, var(--cmw-primary-light) 50%, var(--cmw-primary) 100%);
+    border-radius: var(--cmw-radius-xl);
+    padding: var(--cmw-spacing-3xl) var(--cmw-spacing-2xl);
+    margin-bottom: var(--cmw-spacing-2xl);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--cmw-shadow-xl);
+}
+
+.cmw-hero-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+}
+
+.cmw-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.cmw-company-logo {
+    width: 120px;
+    height: 120px;
+    background: var(--cmw-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--cmw-spacing-xl);
+    box-shadow: var(--cmw-shadow-lg);
+    padding: var(--cmw-spacing-md);
+    border: 4px solid rgba(255,255,255,0.2);
+}
+
+.cmw-company-logo img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+.cmw-hero-header h1 {
+    font-family: var(--cmw-font-heading);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cmw-white);
+    margin: 0 0 var(--cmw-spacing-md);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.cmw-tagline {
+    font-size: 1.125rem;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: var(--cmw-spacing-xl);
+    font-weight: 300;
+}
+
+/* Badges Header */
+.cmw-hero-badges {
+    display: flex;
+    justify-content: center;
+    gap: var(--cmw-spacing-md);
+    flex-wrap: wrap;
+}
+
+.cmw-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--cmw-spacing-xs);
+    padding: var(--cmw-spacing-sm) var(--cmw-spacing-md);
+    background: rgba(255,255,255,0.15);
+    border-radius: 50px;
+    font-size: 0.875rem;
+    color: var(--cmw-white);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.cmw-badge--premium {
+    background: linear-gradient(135deg, var(--cmw-accent) 0%, var(--cmw-accent-dark) 100%);
+    border-color: var(--cmw-accent);
+}
+
+/* Tooltip */
+.cmw-tooltip-trigger {
+    position: relative;
+    cursor: help;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: var(--cmw-spacing-xs);
+    transition: background var(--cmw-transition-fast);
+}
+
+.cmw-tooltip-trigger:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+.cmw-tooltip-trigger::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: var(--cmw-spacing-sm) var(--cmw-spacing-md);
+    background: var(--cmw-gray-900);
+    color: var(--cmw-white);
+    font-size: 0.75rem;
+    white-space: nowrap;
+    border-radius: var(--cmw-radius-sm);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--cmw-transition-fast);
+    z-index: 100;
+    font-weight: normal;
+}
+
+.cmw-tooltip-trigger::after {
+    content: '';
+    position: absolute;
+    bottom: calc(100% + 2px);
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: var(--cmw-gray-900);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--cmw-transition-fast);
+}
+
+.cmw-tooltip-trigger:hover::before,
+.cmw-tooltip-trigger:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ==========================================================================
+   6. SECTIONS & CARDS
+   ========================================================================== */
+
+.cmw-section {
+    background: var(--cmw-white);
+    border-radius: var(--cmw-radius-lg);
+    padding: var(--cmw-spacing-2xl);
+    margin-bottom: var(--cmw-spacing-xl);
+    box-shadow: var(--cmw-shadow-sm);
+    border: 1px solid var(--cmw-gray-200);
+}
+
+.cmw-section-header {
+    display: flex;
+    align-items: center;
+    gap: var(--cmw-spacing-md);
+    margin-bottom: var(--cmw-spacing-xl);
+    padding-bottom: var(--cmw-spacing-lg);
+    border-bottom: 2px solid var(--cmw-gray-100);
+}
+
+.cmw-section-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--cmw-primary) 0%, var(--cmw-primary-light) 100%);
+    border-radius: var(--cmw-radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cmw-white);
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.cmw-section-title {
+    font-family: var(--cmw-font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cmw-primary);
+    margin: 0;
+}
+
+/* ==========================================================================
+   7. STATS GRID
+   ========================================================================== */
+
+.cmw-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--cmw-spacing-lg);
+}
+
+.cmw-stat-card {
+    background: linear-gradient(135deg, var(--cmw-gray-50) 0%, var(--cmw-white) 100%);
+    border-radius: var(--cmw-radius-md);
+    padding: var(--cmw-spacing-xl);
+    text-align: center;
+    border: 1px solid var(--cmw-gray-200);
+    transition: all var(--cmw-transition-base);
+}
+
+.cmw-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--cmw-shadow-md);
+    border-color: var(--cmw-accent);
+}
+
+.cmw-stat-value {
+    font-family: var(--cmw-font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cmw-primary);
+    line-height: 1.2;
+}
+
+.cmw-stat-label {
+    font-size: 0.875rem;
+    color: var(--cmw-gray-600);
+    margin-top: var(--cmw-spacing-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   8. INTRO CARD
+   ========================================================================== */
+
+.cmw-intro-card {
+    background: linear-gradient(135deg, var(--cmw-gray-50) 0%, var(--cmw-white) 100%);
+    border-left: 4px solid var(--cmw-accent);
+    padding: var(--cmw-spacing-xl);
+    border-radius: 0 var(--cmw-radius-md) var(--cmw-radius-md) 0;
+    margin-bottom: var(--cmw-spacing-xl);
+}
+
+.cmw-intro-card p {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--cmw-gray-700);
+    margin: 0;
+}
+
+/* ==========================================================================
+   9. TABLEAUX (FONDS & CONTENU)
+   ========================================================================== */
+
+/* Container des fonds avec overlay (UNIFIÉ) */
+.cmw-funds-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--cmw-radius-md);
+    min-height: 200px;
+}
+
+.cmw-funds-table-container {
+    overflow-x: auto;
+}
+
+.cmw-funds-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+}
+
+.cmw-funds-table thead {
+    background: linear-gradient(135deg, var(--cmw-primary) 0%, var(--cmw-primary-light) 100%);
+}
+
+.cmw-funds-table th {
+    padding: var(--cmw-spacing-md) var(--cmw-spacing-lg);
+    text-align: left;
+    color: var(--cmw-white);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.cmw-funds-table td {
+    padding: var(--cmw-spacing-md) var(--cmw-spacing-lg);
+    border-bottom: 1px solid var(--cmw-gray-200);
+    color: var(--cmw-gray-700);
+}
+
+.cmw-funds-table tbody tr:hover {
+    background-color: var(--cmw-gray-50);
+}
+
+.cmw-funds-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.cmw-fund-name {
+    font-weight: 600;
+    color: var(--cmw-primary);
+}
+
+.cmw-fund-isin {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.8125rem;
+    color: var(--cmw-gray-500);
+}
+
+.cmw-fund-category {
+    display: inline-block;
+    padding: var(--cmw-spacing-xs) var(--cmw-spacing-sm);
+    background: var(--cmw-gray-100);
+    border-radius: var(--cmw-radius-sm);
+    font-size: 0.8125rem;
+}
+
+/* Table content générique */
+.cmw-content-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cmw-content-table th,
+.cmw-content-table td {
+    padding: var(--cmw-spacing-md);
+    text-align: left;
+    border-bottom: 1px solid var(--cmw-gray-200);
+}
+
+.cmw-content-table th {
+    background: var(--cmw-gray-50);
+    font-weight: 600;
+    color: var(--cmw-primary);
+}
+
+/* ==========================================================================
+   10. CONTENT BLOCKS (h2, h3, h4, p, listes) - UNIFIÉ
+   ========================================================================== */
+
+.cmw-content-block {
+    color: var(--cmw-gray-700);
+    line-height: 1.8;
+}
+
+/* Titres avec espacement corrigé */
+.cmw-content-block h2 {
+    font-family: var(--cmw-font-heading) !important;
+    font-size: 1.625rem !important;
+    font-weight: 600 !important;
+    color: var(--cmw-primary) !important;
+    margin: var(--cmw-spacing-2xl) 0 var(--cmw-spacing-lg) 0 !important;
+    padding-bottom: var(--cmw-spacing-sm) !important;
+    border-bottom: 2px solid var(--cmw-accent) !important;
+}
+
+.cmw-content-block h3 {
+    font-family: var(--cmw-font-heading) !important;
+    font-size: 1.375rem !important;
+    font-weight: 600 !important;
+    color: var(--cmw-primary-light) !important;
+    margin: var(--cmw-spacing-xl) 0 var(--cmw-spacing-md) 0 !important;
+}
+
+.cmw-content-block h4 {
+    font-family: var(--cmw-font-heading) !important;
+    font-size: 1.125rem !important;
+    font-weight: 600 !important;
+    color: var(--cmw-gray-800) !important;
+    margin: var(--cmw-spacing-lg) 0 var(--cmw-spacing-sm) 0 !important;
+}
+
+/* Premier titre sans margin-top */
+.cmw-content-block h2:first-child,
+.cmw-content-block h3:first-child,
+.cmw-content-block h4:first-child {
+    margin-top: 0 !important;
+}
+
+/* Paragraphes */
+.cmw-content-block p {
+    margin-bottom: var(--cmw-spacing-md);
+    font-size: 1rem;
+}
+
+/* Listes */
+.cmw-content-block ul,
+.cmw-content-block ol {
+    margin: var(--cmw-spacing-md) 0;
+    padding-left: var(--cmw-spacing-xl);
+}
+
+.cmw-content-block li {
+    margin-bottom: var(--cmw-spacing-sm);
+    font-size: 1rem !important;
+    line-height: 1.7 !important;
+}
+
+.cmw-content-block ul li::marker {
+    color: var(--cmw-accent);
+}
+
+/* Liens */
+.cmw-content-block a {
+    color: var(--cmw-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--cmw-accent);
+    text-underline-offset: 2px;
+    transition: all var(--cmw-transition-fast);
+}
+
+.cmw-content-block a:hover {
+    color: var(--cmw-accent);
+}
+
+/* ==========================================================================
+   11. UNLOCK OVERLAY & CTA - UNIFIÉ
+   ========================================================================== */
+
+/* Effet de flou sur le contenu */
+.cmw-blur {
+    filter: blur(5px);
+    -webkit-filter: blur(5px);
+    user-select: none;
+    -webkit-user-select: none;
+    pointer-events: none;
+}
+
+/* Overlay de déblocage */
+.cmw-unlock-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.7) 30%,
+        rgba(255, 255, 255, 0.95) 60%,
+        rgba(255, 255, 255, 1) 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    padding: var(--cmw-spacing-xl);
+    min-height: 200px;
+}
+
+/* Contenu de l'overlay */
+.cmw-unlock-content {
+    text-align: center;
+    padding: var(--cmw-spacing-2xl);
+    max-width: 400px;
+    background: var(--cmw-white);
+    border-radius: var(--cmw-radius-lg);
+    box-shadow: var(--cmw-shadow-xl);
+    border: 1px solid var(--cmw-gray-200);
+}
+
+/* Icône de cadenas */
+.cmw-unlock-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--cmw-accent) 0%, var(--cmw-accent-dark) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--cmw-spacing-lg);
+    box-shadow: 0 8px 25px rgba(201, 162, 39, 0.3);
+}
+
+.cmw-unlock-icon::before {
+    content: "🔒";
+    font-size: 28px;
+    line-height: 1;
+}
+
+/* Texte de l'overlay */
+.cmw-unlock-text {
+    font-size: 1.125rem;
+    color: var(--cmw-gray-700);
+    margin-bottom: var(--cmw-spacing-xl);
+    line-height: 1.6;
+}
+
+/* Bouton dans l'overlay */
+.cmw-unlock-content .cmw-btn--primary {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--cmw-spacing-sm);
+    padding: var(--cmw-spacing-md) var(--cmw-spacing-2xl);
+    background: linear-gradient(135deg, var(--cmw-accent) 0%, var(--cmw-accent-dark) 100%);
+    color: var(--cmw-white);
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--cmw-transition-base);
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(201, 162, 39, 0.3);
+}
+
+.cmw-unlock-content .cmw-btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(201, 162, 39, 0.4);
+}
+
+/* ==========================================================================
+   12. MÉTHODOLOGIE - UNIFIÉ
+   ========================================================================== */
+
+.cmw-methodology-section {
+    background: linear-gradient(135deg, var(--cmw-gray-50) 0%, var(--cmw-white) 100%);
+    border: 1px solid var(--cmw-gray-200);
+    border-radius: var(--cmw-radius-lg);
+    padding: var(--cmw-spacing-2xl);
+    margin-top: var(--cmw-spacing-2xl);
+}
+
+.cmw-methodology-section .cmw-section-header {
+    border-bottom-color: var(--cmw-gray-200);
+}
+
+/* Warning box */
+.cmw-methodology-warning {
+    background: linear-gradient(135deg, #fff8e1 0%, #fffde7 100%);
+    border: 1px solid #ffe082;
+    border-left: 4px solid var(--cmw-warning);
+    border-radius: var(--cmw-radius-md);
+    padding: var(--cmw-spacing-lg);
+    margin-bottom: var(--cmw-spacing-xl);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--cmw-spacing-md);
+}
+
+.cmw-methodology-warning::before {
+    content: "⚠️";
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.cmw-methodology-warning p {
+    margin: 0;
+    color: var(--cmw-gray-800);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+}
+
+/* Critères */
+.cmw-criteria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--cmw-spacing-lg);
+}
+
+.cmw-criteria-card {
+    background: var(--cmw-white);
+    border: 1px solid var(--cmw-gray-200);
+    border-radius: var(--cmw-radius-md);
+    padding: var(--cmw-spacing-lg);
+    transition: all var(--cmw-transition-base);
+}
+
+.cmw-criteria-card:hover {
+    border-color: var(--cmw-accent);
+    box-shadow: var(--cmw-shadow-sm);
+}
+
+.cmw-criteria-header {
+    display: flex;
+    align-items: center;
+    gap: var(--cmw-spacing-sm);
+    margin-bottom: var(--cmw-spacing-md);
+}
+
+.cmw-criteria-number {
+    width: 28px;
+    height: 28px;
+    background: var(--cmw-primary);
+    color: var(--cmw-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.cmw-criteria-title {
+    font-weight: 600;
+    color: var(--cmw-primary);
+    font-size: 1rem;
+}
+
+.cmw-criteria-desc {
+    color: var(--cmw-gray-600);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ==========================================================================
+   13. CONTACT CARD
+   ========================================================================== */
+
+.cmw-contact-card {
+    background: linear-gradient(135deg, var(--cmw-primary) 0%, var(--cmw-primary-light) 100%);
+    border-radius: var(--cmw-radius-lg);
+    padding: var(--cmw-spacing-2xl);
+    color: var(--cmw-white);
+    text-align: center;
+}
+
+.cmw-contact-card h3 {
+    font-family: var(--cmw-font-heading);
+    font-size: 1.5rem;
+    margin-bottom: var(--cmw-spacing-md);
+}
+
+.cmw-contact-card p {
+    opacity: 0.9;
+    margin-bottom: var(--cmw-spacing-xl);
+}
+
+.cmw-contact-info {
+    display: flex;
+    justify-content: center;
+    gap: var(--cmw-spacing-2xl);
+    flex-wrap: wrap;
+}
+
+.cmw-contact-item {
+    display: flex;
+    align-items: center;
+    gap: var(--cmw-spacing-sm);
+}
+
+.cmw-contact-item a {
+    color: var(--cmw-white);
+    text-decoration: none;
+    transition: color var(--cmw-transition-fast);
+}
+
+.cmw-contact-item a:hover {
+    color: var(--cmw-accent);
+}
+
+/* ==========================================================================
+   14. DISCLAIMER
+   ========================================================================== */
+
+.cmw-disclaimer {
+    background: var(--cmw-gray-50);
+    border: 1px solid var(--cmw-gray-200);
+    border-radius: var(--cmw-radius-md);
+    padding: var(--cmw-spacing-lg);
+    margin-top: var(--cmw-spacing-2xl);
+}
+
+.cmw-disclaimer-title {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--cmw-gray-600);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--cmw-spacing-sm);
+}
+
+.cmw-disclaimer p {
+    font-size: 0.8125rem;
+    color: var(--cmw-gray-500);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ==========================================================================
+   15. ARCHIVE
+   ========================================================================== */
+
+.cmw-archive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--cmw-spacing-xl);
+}
+
+.cmw-archive-card {
+    background: var(--cmw-white);
+    border-radius: var(--cmw-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--cmw-shadow-sm);
+    border: 1px solid var(--cmw-gray-200);
+    transition: all var(--cmw-transition-base);
+    display: flex;
+    flex-direction: column;
+}
+
+.cmw-archive-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--cmw-shadow-lg);
+}
+
+.cmw-archive-card-header {
+    background: linear-gradient(135deg, var(--cmw-primary) 0%, var(--cmw-primary-light) 100%);
+    padding: var(--cmw-spacing-xl);
+    text-align: center;
+}
+
+.cmw-archive-logo {
+    width: 80px;
+    height: 80px;
+    background: var(--cmw-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: var(--cmw-spacing-sm);
+}
+
+.cmw-archive-logo img {
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+}
+
+.cmw-archive-card-body {
+    padding: var(--cmw-spacing-xl);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.cmw-archive-card-body h3 {
+    font-family: var(--cmw-font-heading);
+    font-size: 1.25rem;
+    color: var(--cmw-primary);
+    margin: 0 0 var(--cmw-spacing-sm);
+}
+
+.cmw-archive-card-body p {
+    color: var(--cmw-gray-600);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.cmw-archive-meta {
+    display: flex;
+    gap: var(--cmw-spacing-md);
+    margin-top: var(--cmw-spacing-md);
+    padding-top: var(--cmw-spacing-md);
+    border-top: 1px solid var(--cmw-gray-200);
+}
+
+.cmw-archive-meta span {
+    font-size: 0.8125rem;
+    color: var(--cmw-gray-500);
+}
+
+/* ==========================================================================
+   16. BOUTONS
+   ========================================================================== */
+
+.cmw-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--cmw-spacing-sm);
+    padding: var(--cmw-spacing-md) var(--cmw-spacing-xl);
+    border-radius: var(--cmw-radius-md);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all var(--cmw-transition-base);
+    border: none;
+}
+
+.cmw-btn--primary {
+    background: linear-gradient(135deg, var(--cmw-accent) 0%, var(--cmw-accent-dark) 100%);
+    color: var(--cmw-white);
+    box-shadow: 0 4px 15px rgba(201, 162, 39, 0.3);
+}
+
+.cmw-btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(201, 162, 39, 0.4);
+}
+
+.cmw-btn--secondary {
+    background: var(--cmw-white);
+    color: var(--cmw-primary);
+    border: 2px solid var(--cmw-primary);
+}
+
+.cmw-btn--secondary:hover {
+    background: var(--cmw-primary);
+    color: var(--cmw-white);
+}
+
+.cmw-btn--outline {
+    background: transparent;
+    color: var(--cmw-white);
+    border: 2px solid var(--cmw-white);
+}
+
+.cmw-btn--outline:hover {
+    background: var(--cmw-white);
+    color: var(--cmw-primary);
+}
+
+/* ==========================================================================
+   17. ANIMATIONS
+   ========================================================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.cmw-animate-in {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.cmw-animate-pulse {
+    animation: pulse 2s ease infinite;
+}
+
+/* ==========================================================================
+   18. RESPONSIVE - TABLET (max-width: 900px)
+   ========================================================================== */
+
+@media (max-width: 900px) {
+    .cmw-gerant-container {
+        padding: var(--cmw-spacing-lg);
+    }
+
+    .cmw-hero-header {
+        padding: var(--cmw-spacing-2xl) var(--cmw-spacing-lg);
+    }
+
+    .cmw-hero-header h1 {
+        font-size: 2rem;
+    }
+
+    .cmw-section {
+        padding: var(--cmw-spacing-xl);
+    }
+
+    .cmw-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cmw-criteria-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cmw-archive-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   19. RESPONSIVE - MOBILE (max-width: 768px)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .cmw-gerant-container {
+        padding: var(--cmw-spacing-md);
+    }
+
+    .cmw-hero-header {
+        padding: var(--cmw-spacing-xl) var(--cmw-spacing-md);
+        border-radius: var(--cmw-radius-md);
+    }
+
+    .cmw-company-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .cmw-hero-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .cmw-tagline {
+        font-size: 1rem;
+    }
+
+    .cmw-hero-badges {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cmw-section {
+        padding: var(--cmw-spacing-lg);
+        border-radius: var(--cmw-radius-md);
+        margin-bottom: var(--cmw-spacing-lg);
+    }
+
+    .cmw-section-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cmw-section-title {
+        font-size: 1.25rem;
+    }
+
+    .cmw-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cmw-stat-card {
+        padding: var(--cmw-spacing-lg);
+    }
+
+    .cmw-stat-value {
+        font-size: 1.75rem;
+    }
+
+    /* Content blocks responsive */
+    .cmw-content-block h2 {
+        font-size: 1.375rem !important;
+        margin: var(--cmw-spacing-xl) 0 var(--cmw-spacing-md) 0 !important;
+    }
+
+    .cmw-content-block h3 {
+        font-size: 1.1875rem !important;
+        margin: var(--cmw-spacing-lg) 0 var(--cmw-spacing-sm) 0 !important;
+    }
+
+    .cmw-content-block h4 {
+        font-size: 1.0625rem !important;
+    }
+
+    /* Funds table responsive */
+    .cmw-funds-table th,
+    .cmw-funds-table td {
+        padding: var(--cmw-spacing-sm) var(--cmw-spacing-md);
+        font-size: 0.875rem;
+    }
+
+    /* Unlock overlay responsive */
+    .cmw-unlock-content {
+        padding: var(--cmw-spacing-xl);
+        margin: var(--cmw-spacing-md);
+    }
+
+    .cmw-unlock-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .cmw-unlock-icon::before {
+        font-size: 24px;
+    }
+
+    .cmw-unlock-text {
+        font-size: 1rem;
+    }
+
+    /* Méthodologie responsive */
+    .cmw-methodology-section {
+        padding: var(--cmw-spacing-lg);
+    }
+
+    .cmw-methodology-warning {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Contact responsive */
+    .cmw-contact-info {
+        flex-direction: column;
+        gap: var(--cmw-spacing-md);
+    }
+
+    /* Buttons responsive */
+    .cmw-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Blur effect mobile */
+    .cmw-blur {
+        filter: blur(4px);
+        -webkit-filter: blur(4px);
+    }
+}
+
+/* ==========================================================================
+   20. RESPONSIVE - SMALL MOBILE (max-width: 480px)
+   ========================================================================== */
+
+@media (max-width: 480px) {
+    .cmw-gerant-container {
+        padding: var(--cmw-spacing-sm);
+    }
+
+    .cmw-hero-header {
+        padding: var(--cmw-spacing-lg) var(--cmw-spacing-sm);
+    }
+
+    .cmw-company-logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .cmw-hero-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .cmw-badge {
+        font-size: 0.75rem;
+        padding: var(--cmw-spacing-xs) var(--cmw-spacing-sm);
+    }
+
+    .cmw-section {
+        padding: var(--cmw-spacing-md);
+    }
+
+    .cmw-section-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .cmw-section-title {
+        font-size: 1.125rem;
+    }
+
+    .cmw-stat-value {
+        font-size: 1.5rem;
+    }
+
+    .cmw-stat-label {
+        font-size: 0.75rem;
+    }
+
+    /* Content blocks small mobile */
+    .cmw-content-block h2 {
+        font-size: 1.25rem !important;
+    }
+
+    .cmw-content-block h3 {
+        font-size: 1.125rem !important;
+    }
+
+    .cmw-content-block h4 {
+        font-size: 1rem !important;
+    }
+
+    .cmw-content-block p,
+    .cmw-content-block li {
+        font-size: 0.9375rem !important;
+    }
+
+    /* Unlock overlay small mobile */
+    .cmw-unlock-overlay {
+        padding: var(--cmw-spacing-md);
+    }
+
+    .cmw-unlock-content {
+        padding: var(--cmw-spacing-lg);
+    }
+
+    .cmw-unlock-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .cmw-unlock-icon::before {
+        font-size: 20px;
+    }
+
+    .cmw-unlock-text {
+        font-size: 0.9375rem;
+    }
+
+    .cmw-unlock-content .cmw-btn--primary {
+        padding: var(--cmw-spacing-sm) var(--cmw-spacing-lg);
+        font-size: 0.9375rem;
+    }
+
+    /* Table small mobile */
+    .cmw-funds-table {
+        font-size: 0.8125rem;
+    }
+
+    .cmw-funds-table th,
+    .cmw-funds-table td {
+        padding: var(--cmw-spacing-xs) var(--cmw-spacing-sm);
+    }
+
+    /* Blur effect small mobile */
+    .cmw-blur {
+        filter: blur(3px);
+        -webkit-filter: blur(3px);
+    }
+}
+
+/* ==========================================================================
+   FIN DU FICHIER CSS OPTIMISÉ
+   ========================================================================== */
